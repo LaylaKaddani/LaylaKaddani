@@ -8,7 +8,8 @@
 
 
 <div align="center">
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0033CC&center=true&vCenter=true&width=700&lines=Seeking+a+Cybersecurity+Internship;Interested+in+Cybersecurity+%7C+Information+Systems+%7C+Network+Security;4th-Year+Engineering+Student+%7C+CTI+%7C+SecNumedu)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0033CC&center=true&vCenter=true&width=700&lines=Seeking+a+Cybersecurity+Internship;Cybersecurity+%7C+Information+Systems+%7C+Network+Security;4th-Year+Engineering+Student+%7C+CTI+%7C+SecNumedu)](https://git.io/typing-svg)
 
 </div>
 
