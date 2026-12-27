@@ -164,7 +164,7 @@ align="center">
 - **Django web dashboard** with **RBAC** (citizen / admin) and real-time alerts
 
 `Python` `Django` `MQTT` `Mosquitto` `ESP32` `ESP8266` `YOLOv8` `Tkinter` `RFID`
-
+---
 ---
 
 ## Tech Stack
