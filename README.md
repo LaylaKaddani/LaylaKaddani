@@ -1,11 +1,10 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0033CC&height=200&section=header&text=Layla%20KADDANI&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Student%20in%20Cybersecurity&descAlignY=55&descColor=ffffff" width="100%"/>
 
 </div>
 
 ---
-
 
 <div align="center">
 
@@ -21,7 +20,6 @@
 
 </div>
 
-
 ---
 
 ## About Me
@@ -36,7 +34,8 @@ class LaylaKaddani:
 
     # Education
     current     = "EiJV — Engineering Degree in Cybersecurity (CTI, SecNumedu, RNCP40947)"
-     level   = "4th-year Engineering Student in Cybersecurity"```
+    level       = "4th-Year Engineering Student in Cybersecurity"
+```
 
 > I understand connected systems from both their hardware logic and their vulnerabilities.
 
@@ -44,8 +43,7 @@ class LaylaKaddani:
 
 ## Featured Projects
 
-<div
-align="center">
+<div align="center">
 
 ### Windows Security Assessment & Active Directory Hardening Lab
 
@@ -86,8 +84,8 @@ align="center">
 `PHP` `SQL Injection` `XSS` `Access Control` `CSRF` `Semgrep` `Burp Suite` `Docker`
 
 ---
-<div
-align="center">
+
+<div align="center">
 
 ### GeoEvent — Secure Android Application
 
@@ -106,8 +104,7 @@ align="center">
 
 ---
 
-<div
-align="center">
+<div align="center">
 
 ### ARIA — Attacking & Defending a Medical AI
 
@@ -125,8 +122,7 @@ align="center">
 
 ---
 
-<div
-align="center">
+<div align="center">
 
 ### Smart Access Control System — Facial Recognition
 
@@ -146,8 +142,7 @@ align="center">
 
 ---
 
-<div
-align="center">
+<div align="center">
 
 ### Smart Berkane — IoT Smart City
 
@@ -164,13 +159,12 @@ align="center">
 - **Django web dashboard** with **RBAC** (citizen / admin) and real-time alerts
 
 `Python` `Django` `MQTT` `Mosquitto` `ESP32` `ESP8266` `YOLOv8` `Tkinter` `RFID`
----
+
 ---
 
 ## Tech Stack
 
-<div
-align="center">
+<div align="center">
 
 ### Languages
 
@@ -237,15 +231,13 @@ align="center">
 | CCNA Networking Essentials | Cisco NetAcad | February 2026 |
 | Programming For Everybody (Getting Started With Python) | University of Michigan / Coursera | May 2024 |
 
-
 ---
 
-<div
-align="center">
+<div align="center">
 
 ## Let's Connect
 
-*Open to cybersecurity apprenticeship opportunities — September 2026*
+*Open to cybersecurity internship opportunities*
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/layla-kaddani-125294306/)
 
@@ -253,9 +245,6 @@ align="center">
 
 [![Portfolio](https://img.shields.io/badge/View%20Portfolio-0033CC?style=for-the-badge&logo=github&logoColor=white)](https://laylakaddani.github.io/Portfolio_Layla.k/)
 
-<img
-src="https://capsule-render.vercel.app/api?type=waving&color=0033CC&height=100&section=footer"
-width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0033CC&height=100&section=footer" width="100%"/>
 
 </div>
-
