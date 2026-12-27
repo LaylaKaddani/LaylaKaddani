@@ -8,8 +8,7 @@
 
 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0033CC&center=true&vCenter=true&width=700&lines=Seeking+a+24-month+Cybersecurity+Apprenticeship+%E2%80%94+2026;Embedded+Systems+%2B+Cybersecurity+%3D+Double+Expertise;EiJV+Engineering+Student+%7C+CTI+%7C+SecNumedu)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0033CC&center=true&vCenter=true&width=700&lines=Seeking+a+Cybersecurity+Internship;Interested+in+Cybersecurity+%7C+Information+Systems+%7C+Network+Security;4th-Year+Engineering+Student+%7C+CTI+%7C+SecNumedu)](https://git.io/typing-svg)
 
 </div>
 
@@ -36,9 +35,7 @@ class LaylaKaddani:
 
     # Education
     current     = "EiJV — Engineering Degree in Cybersecurity (CTI, SecNumedu, RNCP40947)"
-    level       = "Diplôme d'ingénieure Bac+5 — expected 2028"
-  
-```
+     level   = "4th-year Engineering Student in Cybersecurity"```
 
 > I understand connected systems from both their hardware logic and their vulnerabilities.
 
@@ -166,27 +163,6 @@ align="center">
 - **Django web dashboard** with **RBAC** (citizen / admin) and real-time alerts
 
 `Python` `Django` `MQTT` `Mosquitto` `ESP32` `ESP8266` `YOLOv8` `Tkinter` `RFID`
-
----
-
-<div
-align="center">
-
-### Dashboard d'Analyse - Qualité de l'Eau
-
-[![Repo](https://img.shields.io/badge/GitHub-Dashboard--Analyse--de--Donnes-0033CC?style=flat-square&logo=github)](https://github.com/LaylaKaddani/Dashboard-Analyse-de-Donnes)
-
-</div>
-
-> Python dashboard developed during my internship at **Alpamare Saïdia** to monitor water quality and chemical consumption
-
-- Interactive dashboard for **water quality analysis**
-- Monitoring of **chemical consumption** (chlorine, pH-, flocculant, anti-algae, etc.)
-- Automatically calculates key performance indicators (chemical consumption, cost per customer, and pH compliance)
-- Data cleaning and transformation from **Excel**
-- Standalone executable generated with **PyInstaller**
-
-`Python` `Pandas` `Matplotlib` `Seaborn` `Excel` `PyInstaller`
 
 ---
 
